@@ -1,3 +1,3 @@
-FROM openjdk:22-slim-bullseye
+FROM eclipse-temurin:21-jre-alpine
 ADD *.jar app.jar
 ENTRYPOINT java -jar app.jar
